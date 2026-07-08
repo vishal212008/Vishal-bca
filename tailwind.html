@@ -1,16 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
 </head>
 <body>
-     <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1> <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Web Page</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      background:#4f46e5;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      background:#3730a3;
+      padding:12px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:#facc15;
+    }
+
+    .hero{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      height:70vh;
+      text-align:center;
+      padding:20px;
+      background:linear-gradient(135deg,#4f46e5,#06b6d4);
+      color:white;
+    }
+
+    .hero h1{
+      font-size:3rem;
+      margin-bottom:15px;
+    }
+
+    .hero p{
+      font-size:1.2rem;
+      max-width:600px;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      padding:12px 24px;
+      background:white;
+      color:#4f46e5;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:#facc15;
+      color:#222;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      padding:40px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,.1);
+      transition:.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kg bca 1st year</h1>
+  <p>Welcome to bca of kg by vishal</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Class</a>
+  <a href="#">about us</a>
+  <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Hello, I am Vishal</h1>
+  <p>here I AM TO I WAS A BCA STUDENT
+  </p>
+  <a href="#" class="btn">CLICK HERE</a>
+</section>
+
+<section class="cards">
+  <div class="card">
+    <h2>Fast</h2>
+    <p>Lightweight and responsive design.</p>
+  </div>
+
+  <div class="card">
+    <h2>Modern</h2>
+    <p>Clean layout with attractive colors.</p>
+  </div>
+
+  <div class="card">
+    <h2>Easy</h2>
+    <p>Simple to customize for your own project.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 My Website. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+  
 </body>
 </html>
